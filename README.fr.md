@@ -50,14 +50,14 @@ Le son radio marche dans tous les avions, même quand les boutons ne sont pas su
 
 **PS : deux petits mods en plus**, avec l'accord de PMDG et de Synaptic. Décompressez le fichier, copiez le dossier dans votre dossier Community, puis relancez MSFS.
 
-- **[PMDG 777](../../releases/latest)** (`Squelch-ACP-PMDG-777.zip`) : les molettes de volume des panneaux audio tournent, et Squelch les suit. Pour la version **2.4.147** du 777.
-- **[Synaptic A220](../../releases/latest)** (`Squelch-ACP-A220.zip`) : un clic gauche tire ou enfonce les boutons, et le bouton du haut-parleur règle le volume. Pour la version **1.0.14** de l'A220.
+- **[PMDG 777](../../releases/tag/v0.2)** (`Squelch-ACP-PMDG-777.zip`) : les molettes de volume des panneaux audio tournent, et Squelch les suit. Pour la version **2.4.147** du 777.
+- **[Synaptic A220](../../releases/tag/v0.2)** (`Squelch-ACP-A220.zip`) : un clic gauche tire ou enfonce les boutons, et le bouton du haut-parleur règle le volume. Pour la version **1.0.14** de l'A220.
 
 Avant chaque mise à jour de l'avion, supprimez le dossier du mod : il est fait pour une version précise.
 
 ## Mises à jour
 
-Quand une nouvelle version existe, un bouton apparaît dans Squelch : un clic suffit. Vous pouvez aussi cocher **Installer les mises à jour tout seul** : elles s'installent alors juste avant l'ouverture de Squelch. Les deux mods se mettent à jour à la main.
+Squelch s'en occupe : une nouvelle version s'installe toute seule, juste avant son ouverture, jamais pendant qu'il tourne. Une page **Nouveautés** dit ensuite ce qui a changé. Depuis la 0.1, cliquez une fois sur le bouton bleu. Les deux mods se mettent à jour à la main.
 
 ## Vie privée
 

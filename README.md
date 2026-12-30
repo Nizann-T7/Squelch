@@ -50,14 +50,14 @@ The radio sound works in every aircraft, even when its buttons are not followed.
 
 **PS: two small add-ons**, with permission from PMDG and Synaptic. Unzip the file, copy the folder into your Community folder, then restart MSFS.
 
-- **[PMDG 777](../../releases/latest)** (`Squelch-ACP-PMDG-777.zip`): the volume knobs on the audio panels turn, and Squelch follows them. For 777 version **2.4.147**.
-- **[Synaptic A220](../../releases/latest)** (`Squelch-ACP-A220.zip`): a left click pulls or pushes the knobs, and the speaker knob sets the volume. For A220 version **1.0.14**.
+- **[PMDG 777](../../releases/tag/v0.2)** (`Squelch-ACP-PMDG-777.zip`): the volume knobs on the audio panels turn, and Squelch follows them. For 777 version **2.4.147**.
+- **[Synaptic A220](../../releases/tag/v0.2)** (`Squelch-ACP-A220.zip`): a left click pulls or pushes the knobs, and the speaker knob sets the volume. For A220 version **1.0.14**.
 
 Before every update of the aircraft, delete the add-on's folder: it is made for one exact version.
 
 ## Updates
 
-When a new version is out, a button appears in Squelch: one click is enough. You can also tick **Install updates automatically**: they are then installed just before Squelch opens. The two add-ons are updated by hand.
+Squelch takes care of it: a new version installs by itself just before Squelch opens, never while it is running. A **What's new** page then tells you what changed. From 0.1, click the blue button once. The two add-ons are updated by hand.
 
 ## Privacy
 
