@@ -13,8 +13,9 @@ Squelch donne aux voix de VATSIM le son d'une vraie radio d'avion de ligne : le 
 - **Des voix au même niveau** : un pilote au micro faible s'entend aussi bien que le contrôleur.
 - **La distance** : plus de souffle quand le contrôleur est loin, et des mots hachés en limite de portée si vous le voulez.
 - **Haut-parleur en 3D** (en option) : le haut-parleur reste à sa place quand vous tournez la tête, et s'éloigne quand vous reculez. Il faut MSFS 2024.
-- **Le son HF** sur les fréquences océaniques de Shanwick, Gander et New York, avec le souffle qui remonte lentement après chaque message.
-- **SELCAL** : un buzzer Airbus quand vous volez en Airbus.
+- **Le son HF** sur les fréquences océaniques de Shanwick, Gander et New York : le souffle continue tant que vous êtes sur la fréquence.
+- **SELCAL** : les vrais tons de votre code sur une fréquence océanique, puis un buzzer Airbus quand vous volez en Airbus. Le code vient tout seul de vPilot.
+- **GSX** : le personnel au sol vous parle dans l'interphone. Les annonces et les passagers gardent leur son normal.
 - **Dans la tablette de MSFS 2024** : tous les réglages sont dans le cockpit, sans revenir au bureau.
 
 <p align="center"><img src="images/tablet-radio-fr.png" alt="Squelch sur la tablette de MSFS 2024, page Radio" width="49%"> <img src="images/tablet-effects-fr.png" alt="Squelch sur la tablette de MSFS 2024, page Effets" width="49%"></p>

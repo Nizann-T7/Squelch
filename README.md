@@ -13,8 +13,9 @@ Squelch makes VATSIM voices sound like a real cockpit radio: the tone of a pilot
 - **Even voices**: a pilot with a quiet microphone is as easy to hear as the controller.
 - **Distance**: more static when the controller is far away, and broken words at the edge of range if you want.
 - **3D cockpit speaker** (optional): the speaker stays in its place when you turn your head, and sounds farther away when you move back. Needs MSFS 2024.
-- **HF sound** on the Shanwick, Gander and New York oceanic frequencies, with static that slowly rises again after each message.
-- **SELCAL**: an Airbus buzzer when you fly an Airbus.
+- **HF sound** on the Shanwick, Gander and New York oceanic frequencies: the static keeps going for as long as you are on the frequency.
+- **SELCAL**: the real tones of your code on an oceanic frequency, then an Airbus buzzer when you fly an Airbus. The code comes from vPilot by itself.
+- **GSX**: the ground crew talks to you on the interphone. Announcements and passengers keep their normal sound.
 - **On the MSFS 2024 tablet**: every setting is in the cockpit. Nothing to switch to on the desktop.
 
 <p align="center"><img src="images/tablet-radio-en.png" alt="Squelch on the MSFS 2024 tablet, Radio page" width="49%"> <img src="images/tablet-effects-en.png" alt="Squelch on the MSFS 2024 tablet, Effects page" width="49%"></p>
