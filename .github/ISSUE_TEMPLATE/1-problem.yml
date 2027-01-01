@@ -1,0 +1,40 @@
+name: Report a problem / Signaler un problème
+description: Something does not work as it should / Quelque chose ne marche pas comme prévu
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Press **All good?** in Squelch first: it often finds the cause. / Cliquez d'abord sur **Tout va bien ?** dans Squelch : il trouve souvent la cause.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and at what time? / Que se passe-t-il, et à quelle heure ?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Squelch version / Version de Squelch
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: sim
+    attributes:
+      label: Simulator / Simulateur
+      options:
+        - MSFS 2024
+        - MSFS 2020
+    validations:
+      required: true
+  - type: input
+    id: aircraft
+    attributes:
+      label: Aircraft and version / Avion et version
+      placeholder: PMDG 777-300ER 2.4.147
+  - type: textarea
+    id: report
+    attributes:
+      label: Report file / Fichier de rapport
+      description: "In Squelch: Options > Report a problem, then drop Squelch-rapport.txt here. / Dans Squelch : Options > Signaler un problème, puis déposez Squelch-rapport.txt ici."

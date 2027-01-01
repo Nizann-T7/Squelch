@@ -1,0 +1,15 @@
+name: Aircraft or idea / Avion ou idée
+description: Ask for an aircraft's radio knobs, or suggest something / Demander les boutons radio d'un avion, ou proposer une idée
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Which aircraft, or what idea? / Quel avion, ou quelle idée ?
+    validations:
+      required: true
+  - type: textarea
+    id: real
+    attributes:
+      label: How does it work in the real aircraft? / Comment ça marche dans le vrai avion ?
+      description: A link to a manual or a video helps. / Un lien vers un manuel ou une vidéo aide.

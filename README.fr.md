@@ -1,10 +1,12 @@
 <p align="center"><img src="images/banner.png" alt="Squelch" width="720"></p>
 
-<p align="center"><b>Le vrai son de la radio pour vPilot</b><br><a href="README.md">English</a> · <a href="../../releases/latest">Télécharger</a></p>
+<p align="center"><b>Le vrai son de la radio pour vPilot</b><br><a href="README.md">English</a> · <a href="../../releases/latest">Télécharger</a> · <a href="CHANGELOG.fr.md">Versions</a> · <a href="../../issues/new/choose">Signaler un problème</a></p>
+
+<p align="center"><img src="https://img.shields.io/github/v/release/Nizann-T7/Squelch?label=version&color=2e7d5a" alt="Dernière version"> <img src="https://img.shields.io/github/downloads/Nizann-T7/Squelch/total?label=t%C3%A9l%C3%A9chargements&color=2e7d5a" alt="Téléchargements"> <img src="https://img.shields.io/badge/MSFS-2020%20%7C%202024-262b34" alt="MSFS 2020 et 2024"> <img src="https://img.shields.io/badge/prix-gratuit-262b34" alt="Gratuit"></p>
 
 Squelch donne aux voix de VATSIM le son d'une vraie radio d'avion de ligne : le timbre du casque de pilote ou du haut-parleur du cockpit, le souffle, les clics, et le sifflement quand deux personnes parlent en même temps. Il a été réglé à l'oreille et par la mesure, sur de vrais enregistrements.
 
-> **Version bêta.** Elle est gratuite et des testeurs volent déjà avec, mais il peut rester des défauts. Merci de [signaler les problèmes](../../issues).
+**[Fonctions](#ce-que-ça-change)** · **[Installer](#installer)** · **[Avions](#ce-quil-faut)** · **[GSX](#le-personnel-au-sol-avec-gsx)** · **[Aide](#un-problème-)** · **[Vie privée](#vie-privée)**
 
 ## Ce que ça change
 
@@ -56,15 +58,42 @@ Le son radio marche dans tous les avions, même quand les boutons ne sont pas su
 
 Avant chaque mise à jour de l'avion, supprimez le dossier du mod : il est fait pour une version précise.
 
+## Le personnel au sol avec GSX
+
+Pour entendre le personnel au sol dans l'interphone :
+
+1. Dans les réglages audio de GSX, mettez **Communications Audio Device** sur une sortie que vous n'écoutez pas. Ce peut être la même que celle de vPilot.
+2. Dans Squelch, ouvrez **Options** et choisissez la même sortie dans **Voix du mécano au sol (GSX)**.
+
+Les camions et les bagages gardent leur son normal.
+
+## Un problème ?
+
+Cliquez d'abord sur **Tout va bien ?** dans Squelch : il vérifie votre installation et vous dit quoi changer. **Tester le son** joue une voix sans être connecté.
+
+| Ce qui arrive | Quoi faire |
+|---|---|
+| Vous entendez chaque voix deux fois | Dans vPilot, mettez **Output Device** sur une sortie que vous n'écoutez pas. |
+| Vous n'entendez pas l'ATC | Vérifiez que Squelch est démarré et que votre VHF n'est pas à zéro dans le cockpit. |
+| Il y a du souffle en permanence, ou un son étouffé | Dans vPilot, cochez **Disable realistic ATC audio effects**. |
+| Les boutons ne font rien | Tournez une fois VHF 1, puis VHF 2. Vérifiez que votre avion est dans le tableau plus haut. |
+| La mauvaise radio se coupe | Ne réduisez pas vPilot dans la barre des tâches. |
+| Vous n'entendez pas les tons SELCAL | Tapez votre code dans la fenêtre de connexion de vPilot, et relancez vPilot une fois après une mise à jour. |
+| L'app n'est pas dans la tablette | Relancez MSFS 2024 après l'installation. |
+| Le personnel au sol est muet | Choisissez la même sortie dans GSX et dans Squelch (voir plus haut). |
+| Plus d'ATC après la désinstallation | Dans vPilot, remettez votre casque dans **Output Device**. |
+
+Toujours bloqué ? Dans Squelch, **Options > Signaler un problème** met un fichier sur votre bureau. [Ouvrez un signalement](../../issues/new/choose) et joignez-le. Il ne contient ni votre identifiant VATSIM, ni votre nom Windows, ni enregistrement.
+
 ## Mises à jour
 
-Squelch s'en occupe : une nouvelle version s'installe toute seule, juste avant son ouverture, jamais pendant qu'il tourne. Une page **Nouveautés** dit ensuite ce qui a changé. Depuis la 0.1, cliquez une fois sur le bouton bleu. Les deux mods se mettent à jour à la main.
+Squelch s'en occupe : une nouvelle version s'installe toute seule, juste avant son ouverture, jamais pendant qu'il tourne. vPilot peut rester ouvert. Une page **Nouveautés** dit ensuite ce qui a changé. Toutes les versions sont dans la [liste des versions](CHANGELOG.fr.md). Depuis la 0.1, cliquez une fois sur le bouton bleu. Les deux mods se mettent à jour à la main.
 
 ## Vie privée
 
-- Squelch écoute seulement le son de vPilot. Il n'ouvre jamais votre micro et ne change rien à ce que les autres entendent de vous.
+- Squelch traite le son de vPilot et, si vous le choisissez, celui du personnel au sol de GSX. Il mesure aussi le niveau sonore du PC pour régler le volume. Il n'ouvre jamais votre micro et ne change rien à ce que les autres entendent de vous.
 - Aucun son n'est enregistré ni envoyé.
-- Il ne lit jamais les réglages de vPilot ni votre identifiant VATSIM.
+- Il ne lit jamais les réglages de vPilot ni votre identifiant VATSIM. vPilot lui donne seulement votre code SELCAL.
 - Il télécharge les listes publiques de VATSIM (stations et vols) et cherche ses mises à jour sur cette page. Les deux se désactivent.
 
 ## Désinstaller
